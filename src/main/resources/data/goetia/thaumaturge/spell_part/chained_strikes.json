@@ -1,0 +1,13 @@
+{
+  "aspect": "thaumaturge:vinculum",
+  "behavior": {
+    "type": "goetia:goetia_spell",
+    "spell": "chainedStrikes"
+  },
+  "color": 11542560,
+  "complexity": 3,
+  "icon": "minecraft:textures/item/string.png",
+  "research": {
+    "entry": "goetia:soul_spells"
+  }
+}

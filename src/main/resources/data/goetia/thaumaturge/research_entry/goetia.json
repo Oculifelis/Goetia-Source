@@ -1,0 +1,45 @@
+{
+  "category": "goetia:goetia",
+  "name": "research.goetia.goetia.title",
+  "parents": [
+    "thaumaturge:first_steps"
+  ],
+  "column": 0,
+  "row": 0,
+  "icons": [
+    "goetia:demonic_chalk"
+  ],
+  "stages": [
+    {
+      "text": "research.goetia.goetia.stage_0",
+      "required_knowledge": [
+        {
+          "type": "observation",
+          "category": "thaumaturge:basics",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.goetia.goetia.stage_1"
+    }
+  ],
+  "meta": [
+    "spiky"
+  ],
+  "note_aspects": [
+    {
+      "amount": 3,
+      "aspect": "thaumaturge:ignis"
+    },
+    {
+      "amount": 2,
+      "aspect": "thaumaturge:mortuus"
+    },
+    {
+      "amount": 2,
+      "aspect": "thaumaturge:praecantatio"
+    }
+  ],
+  "complexity": 1
+}

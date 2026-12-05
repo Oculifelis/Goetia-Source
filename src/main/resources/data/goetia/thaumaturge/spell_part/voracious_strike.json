@@ -1,0 +1,13 @@
+{
+  "aspect": "thaumaturge:bestia",
+  "behavior": {
+    "type": "goetia:goetia_spell",
+    "spell": "voraciousStrike"
+  },
+  "color": 11542560,
+  "complexity": 3,
+  "icon": "minecraft:textures/item/diamond_sword.png",
+  "research": {
+    "entry": "goetia:soul_spells"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "category": "goetia:goetia",
+  "name": "research.goetia.imp_symbol.title",
+  "parents": [
+    "goetia:goetia"
+  ],
+  "column": -2,
+  "row": 2,
+  "icons": [
+    "goetia:demonic_chalk"
+  ],
+  "stages": [
+    {
+      "text": "research.goetia.imp_symbol.stage_0"
+    }
+  ],
+  "meta": [
+    "hidden",
+    "round"
+  ]
+}

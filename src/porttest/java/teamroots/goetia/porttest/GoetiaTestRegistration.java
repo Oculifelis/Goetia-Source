@@ -28,7 +28,13 @@ public final class GoetiaTestRegistration {
   new Entry("effect_ticks_before_movement_exactly_once",GoetiaPortTests::effectTicksBeforeMovementExactlyOnce),
   new Entry("alignment_threshold_is_captured_per_player",GoetiaPortTests::alignmentThresholdIsCapturedPerPlayer),
   new Entry("all_recipes_load_and_cross_requires_pristine",GoetiaResourceTests::allRecipesLoadAndCrossRequiresPristine),
-  new Entry("dungeon_loot_actually_generates_both_note_families",GoetiaResourceTests::dungeonLootActuallyGeneratesBothNoteFamilies)
+  new Entry("dungeon_loot_actually_generates_both_note_families",GoetiaResourceTests::dungeonLootActuallyGeneratesBothNoteFamilies),
+  new Entry("daemon_tags_and_creature_type",GoetiaOwnTests::daemonTagsAndCreatureType),
+  new Entry("weapon_traits_are_assigned",GoetiaOwnTests::weaponTraitsAreAssigned),
+  new Entry("data_tables_load",GoetiaOwnTests::dataTablesLoad),
+  new Entry("factions_and_alignment_mirror",GoetiaOwnTests::factionsAndAlignmentMirror),
+  new Entry("holy_damage_hurts_daemons_more",GoetiaOwnTests::holyDamageHurtsDaemonsMore),
+  new Entry("nether_spawns_list_daemons",GoetiaOwnTests::netherSpawnsListDaemons)
  );
  private static Identifier id(String name){return Identifier.fromNamespaceAndPath("goetia",name);}
  @SubscribeEvent public static void functions(RegisterEvent event){if(event.getRegistryKey().equals(Registries.TEST_FUNCTION))event.register(Registries.TEST_FUNCTION,helper->{for(var test:TESTS)helper.register(id(test.name()),test.body());});}

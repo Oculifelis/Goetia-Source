@@ -1,0 +1,23 @@
+{
+  "abyssal_blade": {
+    "burn_seconds": 6,
+    "burning_bonus": 2,
+    "kill_vis": 2
+  },
+  "demon_horn_spear": {
+    "armour_ignored": 0.5,
+    "base_armour_pierce": 0.25,
+    "reach": 1
+  },
+  "blood_knife": {
+    "heal_share": 0.35,
+    "base_heal_share": 0.2,
+    "bleed_ticks": 60
+  },
+  "holy_cross": {
+    "daemon_bonus": 6,
+    "base_daemon_bonus": 3,
+    "reach_multiplier": 2,
+    "ward_ticks": 40
+  }
+}

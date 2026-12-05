@@ -1,0 +1,13 @@
+{
+  "aspect": "thaumaturge:herba",
+  "behavior": {
+    "type": "goetia:goetia_spell",
+    "spell": "angelicGrowth"
+  },
+  "color": 15782000,
+  "complexity": 3,
+  "icon": "minecraft:textures/item/bone_meal.png",
+  "research": {
+    "entry": "goetia:soul_spells"
+  }
+}

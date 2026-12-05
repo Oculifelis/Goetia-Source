@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ],
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:ignis",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:perditio",
+      "amount": 3
+    }
+  ],
+  "key": {
+    "H": "goetia:demon_horn",
+    "S": "thaumaturge:salis_mundus"
+  },
+  "pattern": [
+    "HHH",
+    "HSH"
+  ],
+  "research": {
+    "entry": "goetia:demon_wand_parts"
+  },
+  "result": {
+    "id": "goetia:wand_cap_demon_horn"
+  },
+  "vis": 20
+}

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "goetia:symbol_imp",
+    "goetia:symbol_fiend",
+    "goetia:symbol_demon",
+    "goetia:symbol_devils_trap",
+    "goetia:symbol_forge",
+    "goetia:symbol_open_soul"
+  ]
+}
