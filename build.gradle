@@ -21,6 +21,18 @@ tasks.named('jar') { exclude 'teamroots/goetia/porttest/**'; exclude 'data/goeti
 tasks.named('sourcesJar') { exclude 'teamroots/goetia/porttest/**'; exclude 'data/goetia/structures/port_empty9.nbt' }
 
 repositories { maven { url='https://maven.blamejared.com/'; content { includeGroup 'mezz.jei'; includeGroup 'net.mezzdev.config' } } }
+// Fundamentum is required. 2.2.0 (traits, creature types) is not released yet: a local copy of its jar sits in the
+// gitignored localrepo/. Drop that line once 2.2.0 is in the shared repo.
+repositories {
+ maven { url = file('localrepo'); content { includeGroup 'com.fundamentum' } }
+ maven { url = 'file:///H:/AI_MC_Modding/Fundamentum/repo'; content { includeGroup 'com.fundamentum' } }
+ maven { url = 'https://maven.theillusivec4.top/'; content { includeGroup 'top.theillusivec4.curios' } }
+}
+dependencies {
+ modImplementation "com.fundamentum:fundamentum-forge:${fundamentum_version}"
+ modCompileOnly "top.theillusivec4.curios:curios-forge:${curios_version}:api"
+ modRuntimeOnly "top.theillusivec4.curios:curios-forge:${curios_version}"
+}
 configurations { runtimeClasspath.extendsFrom localRuntime }
 dependencies {
  modCompileOnly 'mezz.jei:jei-1.20.1-common-api:15.71.0.224'
@@ -62,3 +74,10 @@ tasks.named('sourcesJar') {
 tasks.named('jar') { manifest.attributes('MixinConfigs':'goetia.mixins.json') }
 dependencies { annotationProcessor 'org.spongepowered:mixin:0.8.5:processor' }
 mixin { add sourceSets.main,'goetia.refmap.json'; config 'goetia.mixins.json'; if(project.hasProperty('hiddenTest'))config 'goetia.hiddentest.mixins.json' }
+
+// Release jar name, the same format for every mod and MC version: <modid>-<mc>-<version>.jar
+afterEvaluate {
+    def releaseVersion = project.version.toString().replaceFirst(/\+(?:mc)?\d+(?:\.\d+)*/, '').replaceFirst(/-(?:neoforge|forge|fabric)$/, '')
+    def releaseJar = ['remapJar', 'reobfJar', 'jar'].collect { tasks.findByName(it) }.find { it instanceof AbstractArchiveTask }
+    if (releaseJar != null) releaseJar.archiveFileName.set("goetia-${project.minecraft_version}-${releaseVersion}.jar")
+}

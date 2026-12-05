@@ -26,7 +26,7 @@ public final class GoetiaFluids {
  public static final RegistryObject<ForgeFlowingFluid.Source> SOURCE=FLUIDS.register("holy_water",()->new ForgeFlowingFluid.Source(properties()));
  public static final RegistryObject<ForgeFlowingFluid.Flowing> FLOWING=FLUIDS.register("flowing_holy_water",()->new ForgeFlowingFluid.Flowing(properties()));
  public static final RegistryObject<LiquidBlock> BLOCK=GoetiaContent.BLOCKS.register("holy_water",()->new LiquidBlock(SOURCE,BlockBehaviour.Properties.copy(net.minecraft.world.level.block.Blocks.WATER)){
-  @Override public void entityInside(BlockState state,Level level,BlockPos pos,Entity entity){super.entityInside(state,level,pos,entity);if(!level.isClientSide&&entity instanceof GoetiaDemon d)d.holyWater();}
+  @Override public void entityInside(BlockState state,Level level,BlockPos pos,Entity entity){super.entityInside(state,level,pos,entity);if(!level.isClientSide&&entity instanceof GoetiaDemon d)d.holyWater();GoetiaHooks.inHolyWater.accept(entity);}
  });
  public static final RegistryObject<BucketItem> BUCKET=GoetiaContent.ITEMS.register("holy_water_bucket",()->new BucketItem(SOURCE,new Item.Properties().craftRemainder(Items.BUCKET).stacksTo(1)));
  private static ForgeFlowingFluid.Properties properties(){return new ForgeFlowingFluid.Properties(TYPE,SOURCE,FLOWING).bucket(BUCKET).block(BLOCK).slopeFindDistance(4).levelDecreasePerBlock(1).tickRate(5).explosionResistance(100);}

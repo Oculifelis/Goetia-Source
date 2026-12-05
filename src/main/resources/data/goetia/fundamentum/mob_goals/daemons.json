@@ -1,0 +1,10 @@
+{
+  "entity": "#goetia:demons",
+  "goal": "fundamentum:faction_target",
+  "priority": 3,
+  "params": {
+    "range": 16,
+    "interval": 10,
+    "sight": true
+  }
+}

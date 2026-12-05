@@ -7,10 +7,10 @@
   ],
   "key": {
     "S": {
-      "tag": "c:stones"
+      "tag": "forge:stone"
     },
     "C": {
-      "tag": "c:storage_blocks/coal"
+      "tag": "forge:storage_blocks/coal"
     }
   },
   "result": {
