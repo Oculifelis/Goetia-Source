@@ -19,7 +19,8 @@ public final class GoetiaEntities {
   for(int i=0;i<6;i++){int kind=i;String id=new String[]{"symbol_imp","symbol_fiend","symbol_demon","symbol_devils_trap","symbol_forge","symbol_open_soul"}[i];SYMBOLS.add(ENTITIES.register(id,()->EntityType.Builder.<GoetiaSymbol>of((t,w)->new GoetiaSymbol(t,w,kind),MobCategory.MISC).sized(2,.5f).clientTrackingRange(4).updateInterval(3).build("goetia:"+id)));}
  }
  public static final DeferredHolder<EntityType<?>,EntityType<GoetiaBloodProjectile>> BLOOD=ENTITIES.register("blood_projectile",()->EntityType.Builder.<GoetiaBloodProjectile>of(GoetiaBloodProjectile::new,MobCategory.MISC).sized(.5f,.5f).clientTrackingRange(4).updateInterval(3).build("goetia:blood_projectile"));
- public static void register(IEventBus bus){ENTITIES.register(bus);bus.addListener(GoetiaEntities::attributes);}
+ public static void register(IEventBus bus){ENTITIES.register(bus);bus.addListener(GoetiaEntities::attributes);bus.addListener(GoetiaEntities::placements);}
+ private static void placements(net.neoforged.neoforge.event.entity.RegisterSpawnPlacementsEvent e){for(var h:DEMONS)e.register(h.get(),net.minecraft.world.entity.SpawnPlacementTypes.ON_GROUND,net.minecraft.world.level.levelgen.Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,net.minecraft.world.entity.monster.Monster::checkMonsterSpawnRules,net.neoforged.neoforge.event.entity.RegisterSpawnPlacementsEvent.Operation.REPLACE);}
  private static void attributes(EntityAttributeCreationEvent e){for(int i=0;i<3;i++)e.put(DEMONS.get(i).get(),GoetiaDemon.attributes(i).build());for(var h:SYMBOLS)e.put(h.get(),GoetiaSymbol.attributes().build());}
  private GoetiaEntities(){}
 }

@@ -1,0 +1,11 @@
+{
+  "colour": "#8A7A66",
+  "tiers": [
+    [
+      {
+        "type": "armour_pierce",
+        "amount": 0.25
+      }
+    ]
+  ]
+}

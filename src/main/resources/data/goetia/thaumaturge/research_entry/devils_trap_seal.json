@@ -1,0 +1,46 @@
+{
+  "category": "goetia:goetia",
+  "name": "research.goetia.devils_trap_seal.title",
+  "parents": [
+    "goetia:devils_trap",
+    "thaumaturge:control_seals"
+  ],
+  "column": 3,
+  "row": 3,
+  "icons": [
+    "goetia:devils_trap_seal"
+  ],
+  "stages": [
+    {
+      "text": "research.goetia.devils_trap_seal.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:golemancy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.goetia.devils_trap_seal.stage_1",
+      "recipes": [
+        "goetia:crucible/devils_trap_seal"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "amount": 3,
+      "aspect": "thaumaturge:vinculum"
+    },
+    {
+      "amount": 2,
+      "aspect": "thaumaturge:machina"
+    },
+    {
+      "amount": 2,
+      "aspect": "thaumaturge:praecantatio"
+    }
+  ],
+  "complexity": 1
+}

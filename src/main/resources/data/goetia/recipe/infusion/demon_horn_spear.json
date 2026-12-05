@@ -1,0 +1,65 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 16,
+      "aspect": "thaumaturge:ignis"
+    },
+    {
+      "amount": 32,
+      "aspect": "thaumaturge:aversio"
+    },
+    {
+      "amount": 16,
+      "aspect": "thaumaturge:perditio"
+    }
+  ],
+  "catalyst": {
+    "item": "goetia:demon_horn_spear"
+  },
+  "components": [
+    {
+      "item": "goetia:demon_horn"
+    },
+    {
+      "item": "goetia:demon_horn"
+    },
+    {
+      "item": "goetia:demon_horn"
+    },
+    {
+      "item": "goetia:demon_horn"
+    },
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "tag": "c:ingots/iron"
+    }
+  ],
+  "instability": 3,
+  "research": {
+    "entry": "goetia:infernal_infusion"
+  },
+  "result": {
+    "components": {
+      "minecraft:custom_data": {
+        "goetia_infused": 1
+      },
+      "minecraft:enchantment_glint_override": true
+    },
+    "id": "goetia:demon_horn_spear"
+  }
+}

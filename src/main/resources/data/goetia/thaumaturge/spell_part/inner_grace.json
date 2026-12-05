@@ -1,0 +1,13 @@
+{
+  "aspect": "thaumaturge:auram",
+  "behavior": {
+    "type": "goetia:goetia_spell",
+    "spell": "innerGrace"
+  },
+  "color": 15782000,
+  "complexity": 3,
+  "icon": "minecraft:textures/item/diamond.png",
+  "research": {
+    "entry": "goetia:soul_spells"
+  }
+}

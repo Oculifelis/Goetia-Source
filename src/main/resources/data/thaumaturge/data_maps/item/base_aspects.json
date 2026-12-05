@@ -1,0 +1,460 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ],
+  "values": {
+    "goetia:abyssal_blade": [
+      {
+        "aspect": "thaumaturge:aversio",
+        "amount": 6
+      },
+      {
+        "aspect": "thaumaturge:tenebrae",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:metallum",
+        "amount": 2
+      }
+    ],
+    "goetia:altar": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 6
+      },
+      {
+        "aspect": "thaumaturge:potentia",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:vinculum",
+        "amount": 2
+      }
+    ],
+    "goetia:angel_candle": [
+      {
+        "aspect": "thaumaturge:lux",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ignis",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:auram",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praemunio",
+        "amount": 1
+      }
+    ],
+    "goetia:angel_candle_stand": [
+      {
+        "aspect": "thaumaturge:lux",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ignis",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:auram",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praemunio",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:metallum",
+        "amount": 1
+      }
+    ],
+    "goetia:blood_knife": [
+      {
+        "aspect": "thaumaturge:aversio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:victus",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:metallum",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:potentia",
+        "amount": 1
+      }
+    ],
+    "goetia:bottle_holy_water": [
+      {
+        "aspect": "thaumaturge:aqua",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:auram",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:praemunio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:vitreus",
+        "amount": 1
+      }
+    ],
+    "goetia:candle": [
+      {
+        "aspect": "thaumaturge:lux",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ignis",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:bestia",
+        "amount": 1
+      }
+    ],
+    "goetia:candle_stand": [
+      {
+        "aspect": "thaumaturge:lux",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ignis",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:metallum",
+        "amount": 1
+      }
+    ],
+    "goetia:demon_candle": [
+      {
+        "aspect": "thaumaturge:lux",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ignis",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 2
+      }
+    ],
+    "goetia:demon_candle_stand": [
+      {
+        "aspect": "thaumaturge:lux",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ignis",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:metallum",
+        "amount": 1
+      }
+    ],
+    "goetia:demon_hide": [
+      {
+        "aspect": "thaumaturge:bestia",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praemunio",
+        "amount": 2
+      }
+    ],
+    "goetia:demon_horn": [
+      {
+        "aspect": "thaumaturge:bestia",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:aversio",
+        "amount": 2
+      }
+    ],
+    "goetia:demon_horn_spear": [
+      {
+        "aspect": "thaumaturge:aversio",
+        "amount": 5
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:bestia",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:instrumentum",
+        "amount": 2
+      }
+    ],
+    "goetia:demonic_chalk": [
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:potentia",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:sensus",
+        "amount": 1
+      }
+    ],
+    "goetia:empty_bowl": [
+      {
+        "aspect": "thaumaturge:vacuos",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 1
+      }
+    ],
+    "goetia:holy_cross": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:auram",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:praemunio",
+        "amount": 3
+      }
+    ],
+    "goetia:holy_water_bucket": [
+      {
+        "aspect": "thaumaturge:aqua",
+        "amount": 6
+      },
+      {
+        "aspect": "thaumaturge:auram",
+        "amount": 6
+      },
+      {
+        "aspect": "thaumaturge:praemunio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:metallum",
+        "amount": 4
+      }
+    ],
+    "goetia:imp_tallow": [
+      {
+        "aspect": "thaumaturge:bestia",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ignis",
+        "amount": 1
+      }
+    ],
+    "goetia:liquid_bottle": [
+      {
+        "aspect": "thaumaturge:vitreus",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:aqua",
+        "amount": 2
+      }
+    ],
+    "goetia:lost_angel_notes_0": [
+      {
+        "aspect": "thaumaturge:cognitio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:auram",
+        "amount": 2
+      }
+    ],
+    "goetia:lost_angel_notes_1": [
+      {
+        "aspect": "thaumaturge:cognitio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:auram",
+        "amount": 2
+      }
+    ],
+    "goetia:lost_angel_notes_2": [
+      {
+        "aspect": "thaumaturge:cognitio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:auram",
+        "amount": 2
+      }
+    ],
+    "goetia:lost_angel_notes_3": [
+      {
+        "aspect": "thaumaturge:cognitio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:auram",
+        "amount": 2
+      }
+    ],
+    "goetia:lost_angel_notes_4": [
+      {
+        "aspect": "thaumaturge:cognitio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:auram",
+        "amount": 2
+      }
+    ],
+    "goetia:lost_angel_notes_5": [
+      {
+        "aspect": "thaumaturge:cognitio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:auram",
+        "amount": 2
+      }
+    ],
+    "goetia:lost_demon_notes_0": [
+      {
+        "aspect": "thaumaturge:cognitio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 2
+      }
+    ],
+    "goetia:lost_demon_notes_1": [
+      {
+        "aspect": "thaumaturge:cognitio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 2
+      }
+    ],
+    "goetia:lost_demon_notes_2": [
+      {
+        "aspect": "thaumaturge:cognitio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 2
+      }
+    ],
+    "goetia:lost_demon_notes_3": [
+      {
+        "aspect": "thaumaturge:cognitio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 2
+      }
+    ],
+    "goetia:lost_demon_notes_4": [
+      {
+        "aspect": "thaumaturge:cognitio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 2
+      }
+    ],
+    "goetia:lost_demon_notes_5": [
+      {
+        "aspect": "thaumaturge:cognitio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 2
+      }
+    ],
+    "goetia:soul_focus": [
+      {
+        "aspect": "thaumaturge:spiritus",
+        "amount": 6
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 5
+      },
+      {
+        "aspect": "thaumaturge:vitreus",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:desiderium",
+        "amount": 2
+      }
+    ],
+    "goetia:tallow": [
+      {
+        "aspect": "thaumaturge:bestia",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:victus",
+        "amount": 1
+      }
+    ]
+  }
+}

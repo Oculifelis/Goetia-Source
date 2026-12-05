@@ -20,6 +20,17 @@ tasks.named('jar') { exclude 'teamroots/goetia/porttest/**'; exclude 'data/goeti
 tasks.named('sourcesJar') { exclude 'teamroots/goetia/porttest/**'; exclude 'data/goetia/structure/port_empty9.nbt' }
 
 repositories { maven { url='https://maven.blamejared.com/'; content { includeGroup 'mezz.jei'; includeGroup 'net.mezzdev.config' } } }
+// Fundamentum is required. 2.2.0 (traits, creature types) is not released yet: a local copy of its jar sits in the
+// gitignored localrepo/. Drop that line once 2.2.0 is in the shared repo.
+repositories {
+ maven { url = file('localrepo'); content { includeGroup 'com.fundamentum' } }
+ maven { url = 'file:///H:/AI_MC_Modding/Fundamentum/repo'; content { includeGroup 'com.fundamentum' } }
+ maven { url = 'https://maven.theillusivec4.top/'; content { includeGroup 'top.theillusivec4.curios' } }
+}
+dependencies {
+ implementation "com.fundamentum:fundamentum-neoforge:${fundamentum_version}"
+ runtimeOnly "top.theillusivec4.curios:curios-neoforge:${curios_version}"
+}
 configurations { runtimeClasspath.extendsFrom localRuntime }
 dependencies {
  compileOnly 'mezz.jei:jei-1.21.1-common-api:19.64.0.454'
@@ -56,4 +67,23 @@ tasks.named('sourcesJar') {
  from('LICENSE') { into 'META-INF/licenses/goetia' }
  from('licenses/Goetia-MIT.txt') { into 'META-INF/licenses/goetia' }
  from('CREDITS.md') { into 'META-INF/licenses/goetia' }
+}
+
+// Thaumaturge compat: compiled against a local jar in the gitignored libs/ folder, loaded only when Thaumaturge is present.
+dependencies { compileOnly files('libs/thaumaturge-1.21.1-NeoForge-1.1.0.jar') }
+if (project.hasProperty('thaumTests')) {
+ sourceSets.main.java.srcDir 'src/thaumtest/java'
+ dependencies {
+  localRuntime files('libs/thaumaturge-1.21.1-NeoForge-1.1.0.jar')
+  localRuntime files('libs/lithostitched-1.8.1-neoforge-21.1.jar')
+ }
+}
+tasks.named('jar') { exclude 'teamroots/goetia/thaumtest/**' }
+tasks.named('sourcesJar') { exclude 'teamroots/goetia/thaumtest/**' }
+
+// Release jar name, the same format for every mod and MC version: <modid>-<mc>-<version>.jar
+afterEvaluate {
+    def releaseVersion = project.version.toString().replaceFirst(/\+(?:mc)?\d+(?:\.\d+)*/, '').replaceFirst(/-(?:neoforge|forge|fabric)$/, '')
+    def releaseJar = ['remapJar', 'reobfJar', 'jar'].collect { tasks.findByName(it) }.find { it instanceof AbstractArchiveTask }
+    if (releaseJar != null) releaseJar.archiveFileName.set("goetia-${project.minecraft_version}-${releaseVersion}.jar")
 }

@@ -1,0 +1,21 @@
+{
+  "category": "goetia:goetia",
+  "name": "research.goetia.fiend_symbol.title",
+  "parents": [
+    "goetia:goetia"
+  ],
+  "column": -1,
+  "row": 3,
+  "icons": [
+    "goetia:demonic_chalk"
+  ],
+  "stages": [
+    {
+      "text": "research.goetia.fiend_symbol.stage_0"
+    }
+  ],
+  "meta": [
+    "hidden",
+    "round"
+  ]
+}

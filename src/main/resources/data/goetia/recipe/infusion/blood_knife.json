@@ -1,0 +1,65 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 32,
+      "aspect": "thaumaturge:victus"
+    },
+    {
+      "amount": 16,
+      "aspect": "thaumaturge:mortuus"
+    },
+    {
+      "amount": 8,
+      "aspect": "thaumaturge:praecantatio"
+    }
+  ],
+  "catalyst": {
+    "item": "goetia:blood_knife"
+  },
+  "components": [
+    {
+      "item": "goetia:demon_hide"
+    },
+    {
+      "item": "goetia:demon_hide"
+    },
+    {
+      "item": "goetia:demon_hide"
+    },
+    {
+      "item": "goetia:demon_hide"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "instability": 3,
+  "research": {
+    "entry": "goetia:infernal_infusion"
+  },
+  "result": {
+    "components": {
+      "minecraft:custom_data": {
+        "goetia_infused": 1
+      },
+      "minecraft:enchantment_glint_override": true
+    },
+    "id": "goetia:blood_knife"
+  }
+}

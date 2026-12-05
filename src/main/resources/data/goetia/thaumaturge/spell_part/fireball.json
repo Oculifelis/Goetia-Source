@@ -1,0 +1,13 @@
+{
+  "aspect": "thaumaturge:potentia",
+  "behavior": {
+    "type": "goetia:goetia_spell",
+    "spell": "fireball"
+  },
+  "color": 11542560,
+  "complexity": 3,
+  "icon": "minecraft:textures/item/fire_charge.png",
+  "research": {
+    "entry": "goetia:soul_spells"
+  }
+}

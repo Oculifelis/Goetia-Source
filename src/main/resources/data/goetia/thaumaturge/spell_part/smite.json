@@ -1,0 +1,13 @@
+{
+  "aspect": "thaumaturge:lux",
+  "behavior": {
+    "type": "goetia:goetia_spell",
+    "spell": "smite"
+  },
+  "color": 15782000,
+  "complexity": 3,
+  "icon": "minecraft:textures/item/golden_sword.png",
+  "research": {
+    "entry": "goetia:soul_spells"
+  }
+}

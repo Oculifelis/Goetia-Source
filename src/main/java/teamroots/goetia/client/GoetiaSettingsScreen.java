@@ -1,0 +1,13 @@
+package teamroots.goetia.client;
+import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.components.Button;
+import net.minecraft.client.gui.screens.Screen;
+import net.minecraft.network.chat.Component;
+/** Config screen from the Mods list: opens the alignment icon editor. */
+public final class GoetiaSettingsScreen extends Screen {
+ private final Screen parent;
+ public GoetiaSettingsScreen(Screen parent){super(Component.translatable("goetia.settings.title"));this.parent=parent;}
+ @Override protected void init(){addRenderableWidget(Button.builder(Component.translatable("goetia.settings.move_icon"),b->minecraft.setScreen(new AlignmentHudScreen(this))).bounds(width/2-100,height/2-24,200,20).build());addRenderableWidget(Button.builder(Component.translatable("gui.done"),b->onClose()).bounds(width/2-100,height/2+4,200,20).build());}
+ @Override public void render(GuiGraphics g,int mx,int my,float partial){super.render(g,mx,my,partial);g.drawCenteredString(font,title,width/2,height/2-44,0xFFFFFF);}
+ @Override public void onClose(){minecraft.setScreen(parent);}
+}

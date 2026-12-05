@@ -16,5 +16,5 @@ public final class GoetiaWeapon extends SwordItem {
  private static Tier tier(String id){return new LegacyTier(id.equals("blood_knife")?50:749,id.equals("blood_knife")?-3:id.equals("abyssal_blade")?4:2.5f);}
  public GoetiaWeapon(String id){super(tier(id),new Properties().setNoRepair().attributes(createAttributes(tier(id),3,id.equals("blood_knife")?0:-2.4f)));this.id=id;}
  @Override public boolean isValidRepairItem(ItemStack a,ItemStack b){return false;}
- @Override public boolean onLeftClickEntity(ItemStack stack,Player p,Entity target){if(!p.level().isClientSide){if(!id.equals("blood_knife"))target.igniteForSeconds(3);if(id.equals("demon_horn_spear"))p.getFoodData().eat(1,.5f);else p.causeFoodExhaustion(1);}return false;}
+ @Override public boolean onLeftClickEntity(ItemStack stack,Player p,Entity target){if(!p.level().isClientSide){if(id.equals("demon_horn_spear"))p.getFoodData().eat(1,.5f);else p.causeFoodExhaustion(1);}return false;}
 }
