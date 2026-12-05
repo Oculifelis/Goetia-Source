@@ -1,6 +1,6 @@
-# Goetia Revived
+# Goetia Invoked
 
-Source code of Goetia Revived, a Minecraft mod by Oculifelis.
+Source code of Goetia Invoked, a Minecraft mod by Oculifelis.
 
 The mod is on CurseForge: https://www.curseforge.com/projects/1805191
 
