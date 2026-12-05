@@ -9,5 +9,5 @@ public final class Goetia {
  public static BiConsumer<net.minecraft.world.entity.LivingEntity,net.minecraft.world.damagesource.DamageSource> attackVisual=(p,s)->{};
  public static BiConsumer<net.minecraft.core.BlockPos,net.minecraft.world.entity.player.Player> ritualVisual=(pos,p)->{};
  public static BiConsumer<String,InteractionHand> openScreen=(kind,hand)->{};
- public Goetia(){var bus=net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext.get().getModEventBus();GoetiaContent.register(bus);GoetiaNetwork.register(bus);GoetiaLoot.register(bus);bus.addListener((net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent e)->e.enqueueWork(GoetiaForgeRecipes::setup));net.minecraftforge.fml.ModLoadingContext.get().registerConfig(net.minecraftforge.fml.config.ModConfig.Type.COMMON,GoetiaConfig.SPEC);}
+ public Goetia(){var bus=net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext.get().getModEventBus();GoetiaContent.register(bus);GoetiaNetwork.register(bus);GoetiaLoot.register(bus);GoetiaTables.init();net.minecraftforge.fml.ModLoadingContext.get().registerConfig(net.minecraftforge.fml.config.ModConfig.Type.COMMON,GoetiaConfig.SPEC);if(net.minecraftforge.fml.loading.FMLEnvironment.dist.isClient())teamroots.goetia.client.GoetiaClient.registerConfigScreen();}
 }

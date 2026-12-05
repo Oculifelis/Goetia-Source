@@ -1,0 +1,31 @@
+{
+  "name": "faction.goetia.heavenly_host",
+  "color": "#E8D890",
+  "icon": "goetia:holy_cross",
+  "description": "faction.goetia.heavenly_host.desc",
+  "professions": [
+    "minecraft:cleric"
+  ],
+  "relations": {
+    "goetia:infernal_host": "enemy"
+  },
+  "min": -1000,
+  "max": 1000,
+  "start": 0,
+  "ranks": [
+    {
+      "id": "stranger",
+      "min": -1000,
+      "attitude": "neutral"
+    },
+    {
+      "id": "blessed",
+      "min": 250,
+      "attitude": "friendly"
+    }
+  ],
+  "actions": {
+    "kill_member": -10,
+    "kill_enemy": 5
+  }
+}

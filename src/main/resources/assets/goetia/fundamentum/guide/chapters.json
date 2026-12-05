@@ -1,0 +1,30 @@
+{
+  "title": "Goetia",
+  "icon": "goetia:goetia_guide",
+  "chapters": [
+    {
+      "id": "goetia:overview",
+      "title": "Goetia",
+      "icon": "goetia:goetia_guide",
+      "order": 1
+    },
+    {
+      "id": "goetia:symbols",
+      "title": "Symbols",
+      "icon": "goetia:demonic_chalk",
+      "order": 2
+    },
+    {
+      "id": "goetia:rituals",
+      "title": "Rituals",
+      "icon": "goetia:altar",
+      "order": 3
+    },
+    {
+      "id": "goetia:spells",
+      "title": "Spells",
+      "icon": "goetia:soul_focus",
+      "order": 4
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "colour": "#F2E6A0",
+  "tiers": [
+    [
+      {
+        "type": "bonus_damage",
+        "amount": 3,
+        "conditions": {
+          "type": "target_tag",
+          "tag": "#fundamentum:creature/demon"
+        }
+      }
+    ]
+  ]
+}

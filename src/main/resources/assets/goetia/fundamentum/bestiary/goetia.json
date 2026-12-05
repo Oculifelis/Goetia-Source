@@ -1,0 +1,44 @@
+{
+  "title": "bestiary.goetia",
+  "icon": "goetia:demonic_chalk",
+  "exclude": [
+    "goetia:symbol_imp",
+    "goetia:symbol_fiend",
+    "goetia:symbol_demon",
+    "goetia:symbol_devils_trap",
+    "goetia:symbol_forge",
+    "goetia:symbol_open_soul",
+    "goetia:blood_projectile"
+  ],
+  "biomes": {
+    "goetia:imp": [
+      "minecraft:nether_wastes",
+      "minecraft:crimson_forest",
+      "minecraft:soul_sand_valley"
+    ],
+    "goetia:fiend": [
+      "minecraft:nether_wastes",
+      "minecraft:crimson_forest",
+      "minecraft:soul_sand_valley"
+    ]
+  },
+  "drops": {
+    "goetia:imp": [
+      "minecraft:bone",
+      "goetia:imp_tallow"
+    ],
+    "goetia:fiend": [
+      "minecraft:bone",
+      "goetia:demon_hide"
+    ],
+    "goetia:demon": [
+      "minecraft:bone",
+      "goetia:demon_hide",
+      "minecraft:iron_ingot",
+      "goetia:demon_horn"
+    ]
+  },
+  "zoom": {
+    "goetia:demon": 0.7
+  }
+}

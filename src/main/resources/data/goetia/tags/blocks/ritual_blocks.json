@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "goetia:altar",
+    "goetia:full_bowl",
+    "goetia:empty_bowl",
+    "goetia:demon_candle_stand",
+    "goetia:angel_candle_stand",
+    "goetia:candle_stand"
+  ]
+}
