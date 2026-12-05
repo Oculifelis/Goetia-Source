@@ -16,7 +16,8 @@ public final class Goetia {
   GoetiaContent.register(bus);
   GoetiaNetwork.register(bus);
   GoetiaLoot.register(bus);
-  bus.addListener((net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent e)->e.enqueueWork(GoetiaForgeRecipes::setup));
+  GoetiaTables.init();
+  if(net.neoforged.fml.ModList.get().isLoaded("thaumaturge"))teamroots.goetia.compat.thaumaturge.GoetiaThaum.init(bus);
   container.registerConfig(ModConfig.Type.COMMON,GoetiaConfig.SPEC);
  }
 }

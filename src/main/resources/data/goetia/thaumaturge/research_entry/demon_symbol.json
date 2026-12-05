@@ -1,0 +1,21 @@
+{
+  "category": "goetia:goetia",
+  "name": "research.goetia.demon_symbol.title",
+  "parents": [
+    "goetia:goetia"
+  ],
+  "column": 0,
+  "row": 4,
+  "icons": [
+    "goetia:demonic_chalk"
+  ],
+  "stages": [
+    {
+      "text": "research.goetia.demon_symbol.stage_0"
+    }
+  ],
+  "meta": [
+    "hidden",
+    "round"
+  ]
+}

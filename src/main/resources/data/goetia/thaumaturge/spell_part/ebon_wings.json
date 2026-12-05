@@ -1,0 +1,13 @@
+{
+  "aspect": "thaumaturge:volatus",
+  "behavior": {
+    "type": "goetia:goetia_spell",
+    "spell": "ebonWings"
+  },
+  "color": 11542560,
+  "complexity": 3,
+  "icon": "minecraft:textures/item/feather.png",
+  "research": {
+    "entry": "goetia:soul_spells"
+  }
+}

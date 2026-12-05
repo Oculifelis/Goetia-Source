@@ -1,0 +1,13 @@
+{
+  "aspect": "thaumaturge:aer",
+  "behavior": {
+    "type": "goetia:goetia_spell",
+    "spell": "storm"
+  },
+  "color": 15782000,
+  "complexity": 3,
+  "icon": "minecraft:textures/item/ghast_tear.png",
+  "research": {
+    "entry": "goetia:soul_spells"
+  }
+}

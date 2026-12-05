@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": {
+    "#goetia:demons": {
+      "resist": {
+        "#fundamentum:element/holy": -1.0,
+        "#fundamentum:element/water": -0.5,
+        "#fundamentum:element/shadow": 0.5
+      }
+    }
+  }
+}

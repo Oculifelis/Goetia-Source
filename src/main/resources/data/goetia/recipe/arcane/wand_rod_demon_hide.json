@@ -1,0 +1,39 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ],
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:ignis",
+      "amount": 5
+    },
+    {
+      "aspect": "thaumaturge:perditio",
+      "amount": 5
+    }
+  ],
+  "key": {
+    "H": {
+      "item": "goetia:demon_hide"
+    },
+    "B": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "pattern": [
+    "  H",
+    " B ",
+    "H  "
+  ],
+  "research": {
+    "entry": "goetia:demon_wand_parts"
+  },
+  "result": {
+    "id": "goetia:wand_rod_demon_hide"
+  },
+  "vis": 40
+}

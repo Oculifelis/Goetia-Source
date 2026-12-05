@@ -1,0 +1,21 @@
+{
+  "category": "goetia:goetia",
+  "name": "research.goetia.devils_trap.title",
+  "parents": [
+    "goetia:goetia"
+  ],
+  "column": 2,
+  "row": 2,
+  "icons": [
+    "goetia:demonic_chalk"
+  ],
+  "stages": [
+    {
+      "text": "research.goetia.devils_trap.stage_0"
+    }
+  ],
+  "meta": [
+    "hidden",
+    "round"
+  ]
+}

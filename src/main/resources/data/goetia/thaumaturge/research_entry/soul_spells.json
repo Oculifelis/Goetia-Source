@@ -1,0 +1,43 @@
+{
+  "category": "goetia:goetia",
+  "name": "research.goetia.soul_spells.title",
+  "parents": [
+    "goetia:goetia",
+    "thaumaturge:base_auromancy"
+  ],
+  "column": 3,
+  "row": 1,
+  "icons": [
+    "goetia:soul_focus"
+  ],
+  "stages": [
+    {
+      "text": "research.goetia.soul_spells.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:auromancy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.goetia.soul_spells.stage_1"
+    }
+  ],
+  "note_aspects": [
+    {
+      "amount": 3,
+      "aspect": "thaumaturge:praecantatio"
+    },
+    {
+      "amount": 2,
+      "aspect": "thaumaturge:ignis"
+    },
+    {
+      "amount": 2,
+      "aspect": "thaumaturge:auram"
+    }
+  ],
+  "complexity": 1
+}

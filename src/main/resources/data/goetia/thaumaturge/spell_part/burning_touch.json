@@ -1,0 +1,13 @@
+{
+  "aspect": "thaumaturge:ignis",
+  "behavior": {
+    "type": "goetia:goetia_spell",
+    "spell": "burningTouch"
+  },
+  "color": 11542560,
+  "complexity": 3,
+  "icon": "minecraft:textures/item/blaze_powder.png",
+  "research": {
+    "entry": "goetia:soul_spells"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "category": "goetia:goetia",
+  "name": "research.goetia.demon_wand_parts.title",
+  "parents": [
+    "goetia:goetia"
+  ],
+  "column": -3,
+  "row": 1,
+  "icons": [
+    "goetia:wand_cap_demon_horn"
+  ],
+  "stages": [
+    {
+      "text": "research.goetia.demon_wand_parts.stage_0",
+      "required_knowledge": [
+        {
+          "type": "observation",
+          "category": "thaumaturge:auromancy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.goetia.demon_wand_parts.stage_1",
+      "recipes": [
+        "goetia:arcane/wand_cap_demon_horn",
+        "goetia:arcane/wand_rod_demon_hide"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "amount": 3,
+      "aspect": "thaumaturge:ignis"
+    },
+    {
+      "amount": 2,
+      "aspect": "thaumaturge:praecantatio"
+    },
+    {
+      "amount": 2,
+      "aspect": "thaumaturge:bestia"
+    }
+  ],
+  "complexity": 1
+}
