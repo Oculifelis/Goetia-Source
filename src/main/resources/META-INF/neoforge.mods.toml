@@ -3,10 +3,10 @@ loaderVersion="[4,)"
 license="MIT"
 [[mods]]
 modId="goetia"
-version="0.3.3-port.1"
-displayName="Goetia"
+version="0.4.0"
+displayName="Goetia Invoked"
 authors="Elucent, SirShadow, werty1124, AlexisMachina, Oculifelis"
-description="Unofficial port of the original Goetia by TeamRoots."
+description="Daemon summoning through chalk symbols, rituals and spells, built on the original Goetia by TeamRoots."
 [[dependencies.goetia]]
 modId="neoforge"
 type="required"
@@ -23,6 +23,12 @@ side="BOTH"
 [[mixins]]
 config="goetia.mixins.json"
 
+[[dependencies.goetia]]
+modId="fundamentum"
+type="required"
+versionRange="[2.2.0,)"
+ordering="AFTER"
+side="BOTH"
 [[dependencies.goetia]]
 modId="jei"
 type="optional"

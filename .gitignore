@@ -8,3 +8,6 @@
 
 /old/
 /PITCH-CHECK-*.md
+**/localrepo/
+**/libs/
+*.out

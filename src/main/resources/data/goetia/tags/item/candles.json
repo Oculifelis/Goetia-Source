@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "goetia:demon_candle",
+    "goetia:angel_candle",
+    "goetia:candle",
+    "goetia:demon_candle_stand",
+    "goetia:angel_candle_stand",
+    "goetia:candle_stand"
+  ]
+}
