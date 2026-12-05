@@ -1,0 +1,11 @@
+{
+  "colour": "#E0502A",
+  "tiers": [
+    [
+      {
+        "type": "ignite",
+        "seconds": 3
+      }
+    ]
+  ]
+}

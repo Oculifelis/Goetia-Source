@@ -1,0 +1,11 @@
+{
+  "colour": "#A01818",
+  "tiers": [
+    [
+      {
+        "type": "heal_on_hit",
+        "share": 0.2
+      }
+    ]
+  ]
+}

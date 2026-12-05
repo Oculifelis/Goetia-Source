@@ -18,6 +18,10 @@ public final class GoetiaSpells {
  public static boolean cast(Player p,String name){
   Spell s=ALL.stream().filter(v->v.name().equals(name)).findFirst().orElse(null);
   if(s==null||!eligible(p,s)||!GoetiaContent.holding(p,"soul_focus")||!(p.level() instanceof ServerLevel level))return false;
+  apply(p,s,level);return true;
+ }
+ /** Runs a spell's effect with no checks. Focus casting uses it. */
+ public static void apply(Player p,Spell s,ServerLevel level){
   var d=GoetiaPlayer.data(p);
   switch(s.effect().type()){
    case "timed_tag"->d.putInt(s.effect().tag(),s.duration());
@@ -28,7 +32,7 @@ public final class GoetiaSpells {
    case "lightning"->{for(int i=0;i<8;i++){var bolt=net.minecraft.world.entity.EntityTypes.LIGHTNING_BOLT.create(level,net.minecraft.world.entity.EntitySpawnReason.TRIGGERED);if(bolt!=null){bolt.snapTo(p.getX()+level.getRandom().nextInt(17)-5,p.getY(),p.getZ()+level.getRandom().nextInt(17)-5);level.addFreshEntity(bolt);}}}
    default->throw new IllegalStateException("Unknown spell effect "+s.effect().type());
   }
-  GoetiaPlayer.sync(p);return true;
+  GoetiaPlayer.sync(p);
  }
  private GoetiaSpells(){}
 }
