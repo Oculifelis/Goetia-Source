@@ -1,0 +1,12 @@
+{
+  "summon_vis_per_level": 0.5,
+  "summon_flux_per_level": 0.25,
+  "open_soul_flux_per_value": 0.2,
+  "forge_flux": 2,
+  "essentia_value_per_point": 1,
+  "essentia_max_value": 20,
+  "impurity_per_warp": 10,
+  "purity_ward_ticks_per_point": 100,
+  "holy_water_ward_ticks": 200,
+  "seal_trap_health_share": 0.3
+}

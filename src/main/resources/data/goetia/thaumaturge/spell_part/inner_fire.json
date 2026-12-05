@@ -1,0 +1,13 @@
+{
+  "aspect": "thaumaturge:ignis",
+  "behavior": {
+    "type": "goetia:goetia_spell",
+    "spell": "innerFire"
+  },
+  "color": 11542560,
+  "complexity": 3,
+  "icon": "minecraft:textures/item/flint_and_steel.png",
+  "research": {
+    "entry": "goetia:soul_spells"
+  }
+}

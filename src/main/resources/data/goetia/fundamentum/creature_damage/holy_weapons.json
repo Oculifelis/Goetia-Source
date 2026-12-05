@@ -1,0 +1,6 @@
+{
+  "creature": "demon",
+  "weapon": "#goetia:holy",
+  "damage": "#goetia:weapon_hits",
+  "multiplier": 1.5
+}

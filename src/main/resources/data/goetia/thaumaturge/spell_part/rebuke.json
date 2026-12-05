@@ -1,0 +1,13 @@
+{
+  "aspect": "thaumaturge:aversio",
+  "behavior": {
+    "type": "goetia:goetia_spell",
+    "spell": "rebuke"
+  },
+  "color": 11542560,
+  "complexity": 3,
+  "icon": "minecraft:textures/item/bow.png",
+  "research": {
+    "entry": "goetia:soul_spells"
+  }
+}

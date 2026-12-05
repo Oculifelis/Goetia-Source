@@ -1,0 +1,52 @@
+{
+  "category": "goetia:goetia",
+  "name": "research.goetia.infernal_infusion.title",
+  "parents": [
+    "goetia:goetia",
+    "thaumaturge:infusion"
+  ],
+  "column": 0,
+  "row": 6,
+  "icons": [
+    "goetia:abyssal_blade"
+  ],
+  "stages": [
+    {
+      "text": "research.goetia.infernal_infusion.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.goetia.infernal_infusion.stage_1",
+      "recipes": [
+        "goetia:infusion/abyssal_blade",
+        "goetia:infusion/demon_horn_spear",
+        "goetia:infusion/blood_knife",
+        "goetia:infusion/holy_cross"
+      ]
+    }
+  ],
+  "meta": [
+    "spiky"
+  ],
+  "note_aspects": [
+    {
+      "amount": 3,
+      "aspect": "thaumaturge:ignis"
+    },
+    {
+      "amount": 2,
+      "aspect": "thaumaturge:mortuus"
+    },
+    {
+      "amount": 3,
+      "aspect": "thaumaturge:praecantatio"
+    }
+  ],
+  "complexity": 1
+}
